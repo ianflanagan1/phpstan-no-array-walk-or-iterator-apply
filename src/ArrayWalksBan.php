@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\NoArrayWalks;
+namespace IanFlanagan\PhpstanRules\NoArrayWalkOrIteratorApply;
 
 use IanFlanagan\PhpstanNameBans\Report;
 use IanFlanagan\PhpstanNameBans\UseBan;
@@ -31,6 +31,6 @@ final readonly class ArrayWalksBan implements UseBan
     #[Override]
     public function report(string $name): Report
     {
-        return new Report('noArrayWalks.use', 'runs a function for each element only for its effect', 'Use a `foreach` loop.');
+        return new Report('noArrayWalkOrIteratorApply.use', 'runs a function for each element only for its effect', 'Use a `foreach` loop.');
     }
 }

@@ -1,18 +1,18 @@
-# phpstan-no-array-walks
+# phpstan-no-array-walk-or-iterator-apply
 
 A PHPStan rule that reports `array_walk()`, `array_walk_recursive()` and `iterator_apply()`. Each runs a function only for its effect, which a `foreach` loop shows plainly.
 
 ## Installation
 
 ```sh
-composer require --dev ianflanagan1/phpstan-no-array-walks
+composer require --dev ianflanagan1/phpstan-no-array-walk-or-iterator-apply
 ```
 
 With [phpstan/extension-installer](https://github.com/phpstan/extension-installer) the package is enabled automatically. Otherwise, include it in your `phpstan.neon`:
 
 ```neon
 includes:
-    - vendor/ianflanagan1/phpstan-no-array-walks/rules.neon
+    - vendor/ianflanagan1/phpstan-no-array-walk-or-iterator-apply/rules.neon
 ```
 
 Requires PHP 8.3+ and PHPStan 2.4+.
@@ -21,7 +21,7 @@ Requires PHP 8.3+ and PHPStan 2.4+.
 
 | Identifier | Reports |
 |---|---|
-| `noArrayWalks.use` | `array_walk()`, `array_walk_recursive()`, `iterator_apply()` |
+| `noArrayWalkOrIteratorApply.use` | `array_walk()`, `array_walk_recursive()`, `iterator_apply()` |
 
 A use is found however it is written: a call, a first-class callable such as `array_walk(...)`, or a callable named in a string or an array. A method is found on any class below the one listed.
 

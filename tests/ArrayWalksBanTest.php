@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\NoArrayWalks\Tests;
+namespace IanFlanagan\PhpstanRules\NoArrayWalkOrIteratorApply\Tests;
 
 use IanFlanagan\PhpstanNameBans\BannedFunctionCallablesRule;
 use IanFlanagan\PhpstanNameBans\BannedMethodCallablesRule;

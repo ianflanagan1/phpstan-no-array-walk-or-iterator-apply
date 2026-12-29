@@ -1,5 +1,5 @@
 {
-    "name": "ianflanagan1/phpstan-no-array-walks",
+    "name": "ianflanagan1/phpstan-no-array-walk-or-iterator-apply",
     "description": "PHPStan rule reporting array_walk() and iterator_apply()",
     "type": "phpstan-extension",
     "license": "MIT",
@@ -34,12 +34,12 @@
     ],
     "autoload": {
         "psr-4": {
-            "IanFlanagan\\PhpstanRules\\NoArrayWalks\\": "src/"
+            "IanFlanagan\\PhpstanRules\\NoArrayWalkOrIteratorApply\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "IanFlanagan\\PhpstanRules\\NoArrayWalks\\Tests\\": "tests/"
+            "IanFlanagan\\PhpstanRules\\NoArrayWalkOrIteratorApply\\Tests\\": "tests/"
         },
         "classmap": [
             "tests/data/"
